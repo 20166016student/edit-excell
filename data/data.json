@@ -1,3 +1,688 @@
 [
-  1,2,3,4,5,6,7,8,9,10
+  {
+    "orderNumber": "62",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "64",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "66",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "67",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "68",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "69",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "70",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "71",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "72",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "73",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "74",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "75",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "77",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "78",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "79",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "80",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "81",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "82",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "83",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "84",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "85",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "87",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "88",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "89",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "91",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "92",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "93",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "95",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "96",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "98",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "99",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "100",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "101",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "102",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "103",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "105",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "106",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "107",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "108",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "109",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "110",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "111",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "115",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "116",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "117",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "118",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "119",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "120",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "122",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "123",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "124",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "125",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "127",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "129",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "131",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "132",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "133",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "134",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "135",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "136",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "137",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "139",
+    "lineName": "新綾部園部線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "1",
+    "lineName": "丹波町支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "2",
+    "lineName": "丹波町支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "3",
+    "lineName": "丹波町支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "4",
+    "lineName": "丹波町支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "5",
+    "lineName": "丹波町支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "6",
+    "lineName": "丹波町支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "7",
+    "lineName": "丹波町支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "8",
+    "lineName": "丹波町支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "9",
+    "lineName": "丹波町支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "1",
+    "lineName": "和知支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 3
+  },
+  {
+    "orderNumber": "1",
+    "lineName": "和知連絡線",
+    "lineCode": "33",
+    "voltage": null,
+    "wireTurns": 1
+  },
+  {
+    "orderNumber": "2",
+    "lineName": "和知連絡線",
+    "lineCode": "33",
+    "voltage": null,
+    "wireTurns": 1
+  },
+  {
+    "orderNumber": "3",
+    "lineName": "和知連絡線",
+    "lineCode": "33",
+    "voltage": null,
+    "wireTurns": 1
+  },
+  {
+    "orderNumber": "2",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "3",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "4",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "5",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "6",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "7",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "8",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "9",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "10",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "11",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "12",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "13",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "14",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "15",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "16",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "17",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "18",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "19",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "20",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "21",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "22",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "23",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  },
+  {
+    "orderNumber": "24",
+    "lineName": "大野支線",
+    "lineCode": "77",
+    "voltage": null,
+    "wireTurns": 2
+  }
 ]
